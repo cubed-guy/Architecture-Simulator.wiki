@@ -1,0 +1,7 @@
+- [x] Assign
+- [ ] OP
+  - [x] Locations
+  - [ ] IO
+  - [ ] Bits and Bytes
+- [ ] Graphics
+- [ ] IO
